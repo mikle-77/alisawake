@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlisaWake</string>
+    <string name="main_hint">Экран затемнён, микрофон слушает\nСкажите «Алиса»</string>
+    <string name="notif_title">Алиса: микрофон активен</string>
+    <string name="notif_text">Экран притушен, жду команду «Алиса»</string>
+    <string name="restore">Вернуть яркость</string>
+</resources>
